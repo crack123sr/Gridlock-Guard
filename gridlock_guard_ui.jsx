@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { AlertCircle, MapPin, Clock, Users, Shield, AlertTriangle, TrendingUp, Route } from 'lucide-react';
 
-const API_BASE = 'http://localhost:8003';
+const API_BASE = 'https://gridlock-guard-9.onrender.com';
 
 export default function GridLockGuardUI() {
   const mapContainer = useRef(null);
