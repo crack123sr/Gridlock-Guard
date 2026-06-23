@@ -4,7 +4,7 @@ import 'leaflet/dist/leaflet.css';
 import './App.css';
 import GridLockGuardUI from './gridlock_guard_ui.jsx';
 
-const API_BASE = 'http://localhost:8000';
+const API_BASE = 'https://gridlock-guard-3.onrender.com';
 
 // Fix Leaflet icon issue
 if (L.Icon.Default.prototype._getIconUrl) {
